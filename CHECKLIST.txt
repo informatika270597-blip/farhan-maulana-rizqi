@@ -1,0 +1,50 @@
+BETTERHABITS QA CHECKLIST
+=========================
+
+STRUKTUR & AKSESIBILITAS
+[✓] Tepat empat halaman HTML utama: index.html, produk.html, tentang.html, keranjang.html.
+[✓] Navbar konsisten dan seluruh tautan internal menuju empat halaman utama.
+[✓] CSS dan JavaScript terpisah.
+[✓] Tidak ada ID HTML ganda.
+[✓] Seluruh elemen gambar memiliki alt text.
+[✓] Seluruh referensi aset dan tautan lokal tersedia.
+[✓] CSS berhasil diparse tanpa error; selector top-level duplikat sudah dibersihkan.
+[✓] Modal memakai focus trap, Escape, inert, dan focus restoration.
+[✓] Event delegation memeriksa Element sebelum closest().
+[✓] Animasi mendukung prefers-reduced-motion.
+
+FITUR & LOGIKA
+[✓] Katalog berisi 8 produk; pencarian global, filter, sorting, dan reset katalog.
+[✓] Quick View memiliki markup konsisten di Home dan Produk; gambar dan deskripsi tidak bertumpuk.
+[✓] Wishlist, Recently Viewed, Bundle Builder, dan mini-cart drawer.
+[✓] Habit Starter Quiz dimulai dari progres 0%.
+[✓] Habit Tracker menyertakan pemulihan contoh kebiasaan dan batas 12 kebiasaan.
+[✓] Diskon bundle dan kupon tidak ditumpuk; diskon terbesar dipilih.
+[✓] Gratis ongkir dihitung dari subtotal produk fisik.
+[✓] Checkout menyediakan pesan validasi inline; kode pos menyaring karakter non-angka.
+[✓] Riwayat pesanan lokal disimpan setelah checkout simulasi.
+[✓] Newsletter demo menyimpan status dan mendeteksi email duplikat.
+[✓] 7-Day Better Challenge dan Daily Inspiration tersedia di Home.
+[✓] BetterGuide hybrid: coba API, fallback ke mode demo jika API tidak tersedia.
+[✓] BetterGuide dibatasi 10 pesan per hari; chat sesi sementara, rencana disimpan hanya atas pilihan pengguna.
+[✓] Zona tanggal kuota UI diselaraskan dengan Asia/Jakarta.
+[✓] Respons 429 dari backend menampilkan pesan batas penggunaan dan menyinkronkan kuota antarmuka.
+
+PENGUJIAN YANG TELAH DILAKUKAN
+[✓] node --check script.js dan server.js.
+[✓] 4 halaman dimuat pada smoke test browser tanpa page error.
+[✓] Tidak ada gambar rusak dari pemeriksaan aset lokal.
+[✓] Tidak ada horizontal overflow pada viewport 390px untuk keempat halaman.
+[✓] BetterGuide dapat dibuka/ditutup, merespons dalam mode demo, menyimpan rencana.
+[✓] Habit Tracker memulihkan contoh kebiasaan; Challenge mencatat progres hari pertama.
+[✓] Quick View Home dan Produk terbuka; kolom gambar tidak menimpa kolom deskripsi.
+[✓] Pencarian katalog dan tombol reset bekerja.
+[✓] Checkout menampilkan error email/WhatsApp, menyaring kode pos, mengonfirmasi pesanan, dan menyimpan riwayat.
+[✓] CSS parse: 0 error; repeated top-level selectors: 0.
+
+BATASAN / LANGKAH SEBELUM PRODUKSI
+[ ] Uji visual langsung pada browser dan perangkat pengguna melalui Live Server/server lokal.
+[ ] Uji AI sungguhan setelah API key tersedia pada backend.
+[ ] Uji kuota API dan biaya pada project penyedia sebelum digunakan oleh pengunjung.
+[ ] Untuk produksi: gunakan rate limiter persisten, basis data, autentikasi/izin yang sesuai, monitoring, dan kontrol privasi.
+[ ] Pembayaran, pengiriman, email newsletter, database, dan sinkronisasi lintas perangkat belum terhubung; checkout dan fitur toko masih simulasi.

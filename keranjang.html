@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#173f35">
+  <meta name="description" content="Tinjau keranjang belanja BetterHabits dan isi informasi pemesanan.">
+  <title>Keranjang Belanja — BetterHabits</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body data-page="keranjang">
+  <a class="skip-link" href="#mainContent">Lewati ke konten utama</a>
+  <div class="announcement"><div class="container announcement-inner"><span>🌿 Gratis ongkir produk fisik untuk belanja mulai <strong data-shipping-threshold></strong></span><span class="announcement-note">Small Changes, Big Impact.</span></div></div>
+  <header class="site-header"><div class="container nav">
+    <a class="brand" href="index.html" aria-label="BetterHabits, halaman utama"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M25 45C9 37 4 22 13 10C24 10 31 20 27 32C33 15 42 8 49 11C51 26 42 40 25 45Z" fill="#78966A"/><path d="M26 45V26M26 32C21 23 15 18 9 17" fill="none" stroke="#183F35" stroke-width="2.2" stroke-linecap="round"/></svg><span>BetterHabits</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Navigasi utama"><a href="index.html">Beranda</a><a href="produk.html">Produk</a><a href="tentang.html">Tentang</a><a href="keranjang.html" class="active" aria-current="page">Keranjang</a></nav>
+    <div class="nav-tools"><form class="nav-search" action="produk.html" method="get" role="search"><label class="sr-only" for="navSearch">Cari produk</label><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="navSearch" name="q" type="search" list="productSuggestions" aria-label="Cari produk BetterHabits" placeholder="Cari produk..." autocomplete="off"><button type="submit" aria-label="Cari">↗</button></form><button class="icon-button theme-toggle" type="button" aria-label="Aktifkan mode gelap" title="Ganti tema"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.1A8.4 8.4 0 0 1 9.9 3.5 8.7 8.7 0 1 0 20.5 14.1Z"/></svg></button><a class="cart-link" href="keranjang.html" aria-label="Keranjang belanja saat ini">Keranjang <span class="cart-badge" data-cart-count>0</span></a><button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false">☰</button></div>
+  </div></header>
+
+  <main id="mainContent">
+    <section class="cart-banner"><div class="container cart-banner-grid"><div><span class="eyebrow">SELANGKAH LAGI</span><h1>Keranjang yang disusun dengan niat baik.</h1><p>Periksa pilihanmu, gunakan kode promo jika tersedia, lalu lengkapi detail pemesanan.</p><a href="produk.html" class="text-link">← Lanjut jelajahi produk</a></div><div class="cart-banner-image"><img src="assets/cart-banner.webp" alt="Pria muda berambut ikal mengenakan kaus hijau gelap sedang berhenti sejenak di meja kerja yang hangat, dikelilingi buku, tanaman, dan jurnal" width="1448" height="1086" fetchpriority="high"></div></div></section>
+
+    <section class="section cart-section"><div class="container">
+      <div class="cart-page-heading"><div><span class="eyebrow">RINGKASAN PILIHANMU</span><h2 tabindex="-1">Keranjang belanja</h2><p class="muted" id="cartItemCount">0 produk</p></div><a href="produk.html" class="btn btn-outline btn-small">Tambah produk ↗</a></div>
+      <div class="empty-cart hidden" id="emptyCart"><div class="empty-cart-icon">🛒</div><h3>Keranjangmu masih kosong.</h3><p>Temukan produk yang bisa menemani langkah kecil berikutnya.</p><a class="btn" href="produk.html">Jelajahi produk</a></div>
+      <div class="cart-layout" id="cartLayout">
+        <section class="cart-main-column" aria-label="Produk di keranjang">
+          <div class="cart-list" id="cartItems" aria-live="polite"></div>
+          <div class="shipping-card"><div class="shipping-heading"><span>🚚</span><div><strong>Progress gratis ongkir</strong><p id="shippingMessage">Tambahkan produk fisik untuk membuka benefit pengiriman.</p></div></div><div class="shipping-track"><span id="shippingProgress"></span></div><small>Gratis ongkir untuk produk fisik dengan subtotal minimal <strong data-shipping-threshold></strong>.</small></div>
+          <section class="checkout-form-panel" id="checkoutSection" aria-labelledby="checkoutHeading"><div class="checkout-section-heading"><span class="eyebrow">INFORMASI PEMESANAN</span><h2 id="checkoutHeading">Lengkapi detail pengiriman.</h2><p>Gunakan informasi yang benar agar pesanan demo dapat diproses dengan tepat.</p></div>
+            <form id="checkoutForm" novalidate>
+              <div class="form-grid">
+                <div class="field full"><label for="fullName">Nama lengkap <span>*</span></label><input id="fullName" name="fullName" autocomplete="name" required minlength="3" maxlength="70" aria-describedby="fullNameError" placeholder="Nama lengkap penerima"><span class="field-error" id="fullNameError" aria-live="polite"></span></div>
+                <div class="field"><label for="email">Alamat email <span>*</span></label><input id="email" name="email" type="email" autocomplete="email" required maxlength="100" aria-describedby="emailError" placeholder="nama@email.com"><span class="field-error" id="emailError" aria-live="polite"></span></div>
+                <div class="field"><label for="phone">Nomor WhatsApp <span>*</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="20" aria-describedby="phoneError" placeholder="08xxxxxxxxxx"><span class="field-error" id="phoneError" aria-live="polite"></span></div>
+                <div class="field full"><label for="address">Alamat lengkap <span>*</span></label><textarea id="address" name="address" rows="3" autocomplete="street-address" required minlength="10" maxlength="220" aria-describedby="addressError" placeholder="Nama jalan, nomor rumah, kecamatan, dan patokan"></textarea><span class="field-error" id="addressError" aria-live="polite"></span></div>
+                <div class="field"><label for="city">Kota / Kabupaten <span>*</span></label><input id="city" name="city" autocomplete="address-level2" required minlength="2" maxlength="50" aria-describedby="cityError" placeholder="Contoh: Malang"><span class="field-error" id="cityError" aria-live="polite"></span></div>
+                <div class="field"><label for="postal">Kode pos <span>*</span></label><input id="postal" name="postal" type="text" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}" minlength="5" maxlength="5" required aria-describedby="postalError" placeholder="5 digit kode pos"><span class="field-error" id="postalError" aria-live="polite"></span></div>
+              </div>
+              <div class="form-divider"></div>
+              <fieldset class="payment-fieldset" aria-describedby="paymentError"><legend>Metode pembayaran <span>*</span></legend><label class="payment-option"><input type="radio" name="payment" value="Transfer bank (simulasi)" checked required><span><strong>Transfer bank</strong><small>Simulasi pembayaran melalui transfer.</small></span></label><label class="payment-option"><input type="radio" name="payment" value="Dompet digital (simulasi)"><span><strong>Dompet digital</strong><small>Simulasi pembayaran digital.</small></span></label><label class="payment-option"><input type="radio" name="payment" value="Bayar di tempat (simulasi)"><span><strong>Bayar di tempat</strong><small>Hanya untuk demonstrasi produk fisik.</small></span></label></fieldset><span class="field-error" id="paymentError" role="status" aria-live="polite"></span>
+              <label class="terms-check"><input type="checkbox" id="termsCheck" required><span>Saya telah memeriksa data pesanan dan memahami bahwa checkout ini merupakan simulasi.</span></label><span class="field-error" id="termsError" aria-live="polite"></span>
+              <button class="btn btn-full" id="placeOrder" type="submit">Buat pesanan demo ↗</button>
+              <p class="form-disclaimer">Tidak ada pembayaran atau pengiriman sungguhan yang diproses dari website demonstrasi ini.</p>
+            </form>
+          </section>
+        </section>
+
+        <aside class="cart-summary" aria-label="Ringkasan pembayaran"><div class="summary-panel"><span class="eyebrow">RINGKASAN PESANAN</span><h3>Detail pembayaran</h3><div class="coupon-box"><label for="couponCode">Punya kode promo?</label><div class="coupon-input-row"><input id="couponCode" type="text" maxlength="20" placeholder="Masukkan kode promo" autocomplete="off"><button type="button" id="applyCoupon">Gunakan</button></div><p id="couponMessage" class="coupon-message" aria-live="polite">Kode tersedia: <span data-promo-list></span>.</p><p id="discountComparison" class="discount-comparison" aria-live="polite"></p></div><div class="summary-row"><span>Subtotal</span><strong id="subtotal">Rp0</strong></div><div class="summary-row"><span id="discountLabel">Diskon</span><strong id="discount">Rp0</strong></div><div class="summary-row"><span>Ongkos kirim</span><strong id="shippingCost">Rp0</strong></div><div class="summary-row summary-total"><span>Total</span><strong id="grandTotal">Rp0</strong></div><div class="summary-security"><span>✓</span><p>Data pemesanan hanya digunakan untuk simulasi alur checkout di halaman ini.</p></div></div><div class="summary-help"><strong>Butuh bantuan memilih?</strong><p>Tanyakan kombinasi produk atau format digital/fisik kepada BetterGuide.</p><button class="text-link" type="button" data-open-guide> Tanya BetterGuide ↗</button><a href="produk.html" class="text-link">Lihat katalog ↗</a></div></aside>
+      </div>
+      <section class="order-history-section hidden" id="orderHistorySection" aria-labelledby="orderHistoryTitle">
+        <div class="order-history-head"><div><span class="eyebrow">TERSIMPAN DI PERANGKAT INI</span><h2 id="orderHistoryTitle">Riwayat pesanan demo</h2><p class="muted">Ringkasan pesanan simulasi yang pernah kamu buat di browser ini.</p></div><button class="text-link danger-link" type="button" id="clearOrderHistory">Hapus riwayat</button></div>
+        <div class="order-history-list" id="orderHistoryList" aria-live="polite"></div>
+      </section>
+    </div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container"><div class="footer-grid"><div><a class="brand footer-brand" href="index.html"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M25 45C9 37 4 22 13 10C24 10 31 20 27 32C33 15 42 8 49 11C51 26 42 40 25 45Z" fill="#AFC49B"/><path d="M26 45V26" stroke="white" stroke-width="2.2" stroke-linecap="round"/></svg><span>BetterHabits</span></a><p class="footer-description">Panduan, jurnal, dan perlengkapan sederhana untuk membangun rutinitas yang lebih baik.</p></div><div><h4>Jelajahi</h4><ul><li><a href="index.html">Beranda</a></li><li><a href="produk.html">Produk</a></li><li><a href="tentang.html">Tentang kami</a></li><li><a href="keranjang.html">Keranjang</a></li></ul></div><div><h4>Koleksi</h4><ul><li><a href="produk.html?kategori=E-Book">E-Book</a></li><li><a href="produk.html?kategori=Buku">Buku & jurnal</a></li><li><a href="produk.html?kategori=Planner">Planner & tracker</a></li><li><a href="produk.html?kategori=Aksesoris">Aksesori</a></li></ul></div><div><h4>Terus bertumbuh</h4><p class="footer-description">Satu langkah kecil hari ini tetap berarti.</p><a class="footer-cta" href="tentang.html">Tentang BetterHabits ↗</a></div></div><div class="footer-bottom"><span>© <span data-year></span> BetterHabits. Hak cipta dilindungi.</span><span>Small Changes, Big Impact.</span></div></div></footer>
+  <div class="floating-actions"><button class="float-btn back-top" type="button" aria-label="Kembali ke atas">↑</button></div><div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="successModal" aria-hidden="true"><section class="modal success-modal" role="dialog" aria-modal="true" aria-labelledby="successTitle" tabindex="-1"><button class="modal-close" data-close-modal type="button" aria-label="Tutup konfirmasi" data-modal-initial-focus>×</button><div class="modal-icon">🌱</div><span class="eyebrow">PESANAN DEMO</span><h2 id="successTitle">Pesanan diterima!</h2><p id="successMessage">Terima kasih telah memilih BetterHabits.</p><button class="btn btn-full" type="button" data-close-modal>Kembali ke beranda</button></section></div>
+
+  <datalist id="productSuggestions"></datalist>
+  <div class="modal-backdrop mini-cart-backdrop" id="miniCartDrawer" aria-hidden="true">
+    <aside class="mini-cart-drawer" role="dialog" aria-modal="true" aria-labelledby="miniCartTitle" tabindex="-1">
+      <div class="mini-cart-head"><div><span class="eyebrow">DITAMBAHKAN KE KERANJANG</span><h2 id="miniCartTitle">Pilihanmu tersimpan.</h2></div><button class="modal-close" data-close-modal type="button" aria-label="Tutup keranjang mini" data-modal-initial-focus>×</button></div>
+      <div class="mini-cart-product" id="miniCartProduct"></div>
+      <div class="mini-cart-subtotal"><span>Subtotal saat ini</span><strong id="miniCartSubtotal">Rp0</strong></div>
+      <p class="mini-cart-note">Kamu bisa mengatur jumlah, promo, dan detail pemesanan di halaman keranjang.</p>
+      <div class="mini-cart-actions"><a class="btn btn-full" href="keranjang.html">Lihat keranjang ↗</a><button class="btn btn-outline btn-full" data-close-modal type="button">Lanjut menjelajah</button></div>
+    </aside>
+  </div>
+
+</body>
+</html>

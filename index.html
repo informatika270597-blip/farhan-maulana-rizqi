@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173f35">
+  <meta name="description" content="Temukan e-book, jurnal, planner, dan tools BetterHabits untuk membangun rutinitas yang lebih fokus, konsisten, dan mindful.">
+  <meta property="og:title" content="BetterHabits — Small Changes, Big Impact">
+  <meta property="og:description" content="Tools dan inspirasi untuk membangun kebiasaan baik, satu langkah kecil setiap hari.">
+  <meta property="og:type" content="website">
+  <title>BetterHabits — Mulai dari Langkah Kecil</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/home-hero.webp" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#mainContent">Lewati ke konten utama</a>
+  <div class="announcement"><div class="container announcement-inner"><span>🌿 Gratis ongkir produk fisik untuk belanja mulai <strong data-shipping-threshold></strong></span><span class="announcement-note">Small Changes, Big Impact.</span></div></div>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="BetterHabits, halaman utama">
+        <svg viewBox="0 0 52 52" aria-hidden="true"><path d="M25 45C9 37 4 22 13 10C24 10 31 20 27 32C33 15 42 8 49 11C51 26 42 40 25 45Z" fill="#78966A"/><path d="M26 45V26M26 32C21 23 15 18 9 17" fill="none" stroke="#183F35" stroke-width="2.2" stroke-linecap="round"/></svg>
+        <span>BetterHabits</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+        <a href="index.html" class="active" aria-current="page">Beranda</a>
+        <a href="produk.html">Produk</a>
+        <a href="tentang.html">Tentang</a>
+        <a href="keranjang.html">Keranjang</a>
+      </nav>
+      <div class="nav-tools">
+        <form class="nav-search" action="produk.html" method="get" role="search">
+          <label class="sr-only" for="navSearch">Cari produk</label>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+          <input id="navSearch" name="q" type="search" list="productSuggestions" aria-label="Cari produk BetterHabits" placeholder="Cari produk..." autocomplete="off">
+          <button type="submit" aria-label="Cari">↗</button>
+        </form>
+        <button class="icon-button theme-toggle" type="button" aria-label="Aktifkan mode gelap" title="Ganti tema"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.1A8.4 8.4 0 0 1 9.9 3.5 8.7 8.7 0 1 0 20.5 14.1Z"/></svg></button>
+        <a class="cart-link" href="keranjang.html" aria-label="Buka keranjang belanja">Keranjang <span class="cart-badge" data-cart-count>0</span></a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <section class="hero-home">
+      <div class="container hero-grid">
+        <div class="hero-copy" data-reveal>
+          <span class="pill"><span class="pill-dot"></span> SMALL CHANGES, BIG IMPACT</span>
+          <h1>Mulai dari langkah kecil.<br><em>Tumbuh jadi lebih baik.</em></h1>
+          <p>Perubahan besar tidak harus dimulai dengan langkah besar. Temukan jurnal, panduan, dan tools sederhana untuk membangun rutinitas yang lebih fokus, konsisten, dan mindful.</p>
+          <div class="hero-actions">
+            <a class="btn" href="produk.html">Jelajahi produk <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-outline" href="tentang.html">Kenali BetterHabits</a>
+          </div>
+          <div class="hero-proof"><span class="proof-stars" aria-label="Lima bintang dekoratif">★★★★★</span><span><strong>Dirancang untuk pertumbuhan sehari-hari</strong><small>Tools praktis untuk langkah yang realistis.</small></span></div>
+        </div>
+        <div class="hero-visual" data-reveal>
+          <img src="assets/home-hero.webp" alt="Pria muda berambut ikal mengenakan kaus hijau gelap sedang menulis jurnal di meja kerja dengan cahaya matahari hangat" fetchpriority="high" width="1448" height="1086">
+          
+          
+        </div>
+      </div>
+      <div class="container benefit-bar" data-reveal>
+        <div class="benefit-item"><span class="benefit-icon">✳</span><span><strong>Produk pilihan</strong><small>Dikurasi untuk rutinitas baik</small></span></div>
+        <div class="benefit-item"><span class="benefit-icon">↗</span><span><strong>Mudah digunakan</strong><small>Panduan yang praktis</small></span></div>
+        <div class="benefit-item"><span class="benefit-icon">⌁</span><span><strong>Digital & fisik</strong><small>Pilih format yang sesuai</small></span></div>
+        <div class="benefit-item"><span class="benefit-icon">♡</span><span><strong>Progres, bukan kesempurnaan</strong><small>Bertumbuh dengan ritmemu</small></span></div>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <div class="section-heading section-heading-row" data-reveal>
+          <div><span class="eyebrow">MULAI DARI SINI</span><h2>Apa yang ingin kamu kembangkan?</h2><p>Temukan koleksi yang sesuai dengan tujuan dan kebutuhanmu saat ini.</p></div>
+          <a class="text-link" href="produk.html">Lihat semua produk <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="category-grid">
+          <a class="category-card" href="produk.html?kategori=E-Book" data-reveal><span class="category-symbol">▤</span><strong>Panduan digital</strong><small>Belajar, refleksi, dan mulai lagi</small><span class="category-arrow">↗</span></a>
+          <a class="category-card" href="produk.html?kategori=Buku" data-reveal><span class="category-symbol">▣</span><strong>Jurnal & buku</strong><small>Ruang untuk menuangkan ide</small><span class="category-arrow">↗</span></a>
+          <a class="category-card" href="produk.html?kategori=Planner" data-reveal><span class="category-symbol">▦</span><strong>Planner & tracker</strong><small>Susun hari lebih terarah</small><span class="category-arrow">↗</span></a>
+          <a class="category-card" href="produk.html?kategori=Aksesoris" data-reveal><span class="category-symbol">✧</span><strong>Aksesori harian</strong><small>Pengingat kecil yang berarti</small><span class="category-arrow">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <div class="section-heading section-heading-row" data-reveal>
+          <div><span class="eyebrow">PILIHAN BETTERHABITS</span><h2>Temukan teman untuk langkah berikutnya.</h2><p>Empat pilihan unggulan untuk menemani rutinitas sehari-hari.</p></div>
+          <a class="text-link" href="produk.html">Jelajahi koleksi <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="product-grid product-grid-four" id="homeProducts" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section editorial-section">
+      <div class="container editorial-note" data-reveal>
+        <div class="editorial-note-art" aria-hidden="true"><span class="editorial-orbit orbit-one"></span><span class="editorial-orbit orbit-two"></span><span class="editorial-leaf">✳</span><span class="editorial-index">BH / 01</span><span class="editorial-word">PROGRESS<br><em>over</em><br>PERFECTION</span></div>
+        <div class="editorial-note-copy"><span class="eyebrow">A GENTLER WAY TO GROW</span><h2>Kamu tidak harus mengubah semuanya hari ini.</h2><p>Mulai dari satu hal yang terasa mungkin. Bangun lingkungan yang mendukung, pilih tools yang sesuai, lalu beri dirimu ruang untuk belajar dari prosesnya. BetterHabits hadir untuk menemani langkah-langkah kecil itu.</p><a href="tentang.html" class="text-link">Kenali cerita BetterHabits <span aria-hidden="true">→</span></a></div>
+      </div>
+    </section>
+
+
+    <section class="section guide-intro-section" id="betterguide-intro">
+      <div class="container guide-intro-grid" data-reveal>
+        <div class="guide-intro-copy">
+          <span class="eyebrow">PENDAMPING PERSONAL</span>
+          <h2>Butuh arah untuk langkah berikutnya?</h2>
+          <p>BetterGuide membantu memahami tujuanmu, menyusun langkah kecil, dan menemukan produk yang sesuai—tanpa memaksa kamu membeli apa pun.</p>
+          <button class="btn" type="button" data-open-guide>Mulai konsultasi <span aria-hidden="true">↗</span></button>
+        </div>
+        <div class="guide-intro-card">
+          <div class="guide-intro-orbit" aria-hidden="true"></div>
+          <span class="guide-intro-icon" aria-hidden="true">✳</span>
+          <span class="eyebrow">BETTERGUIDE AI</span>
+          <h3>“Kita mulai dari hal yang terasa mungkin.”</h3>
+          <p>Konsultasi kebiasaan · Rekomendasi produk · Rencana rutinitas</p>
+          <div class="guide-intro-tags"><span>Ramah</span><span>Personal</span><span>Terarah</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="habit-quiz-section">
+      <div class="container tools-intro-grid">
+        <div class="tools-intro" data-reveal><span class="eyebrow">TEMUKAN TITIK MULA</span><h2>Mulai dari kebutuhanmu, bukan dari semua hal sekaligus.</h2><p>Jawab dua pertanyaan singkat untuk mendapatkan rekomendasi produk yang lebih sesuai dengan tujuanmu.</p><div class="mini-proof"><span>01</span><span>Hanya dua pertanyaan</span><span class="mini-line"></span><span>02</span><span>Rekomendasi personal</span></div></div>
+        <div class="quiz-card" data-reveal>
+          <div class="quiz-card-head"><span class="pill">KUIS AWAL KEBIASAAN</span><span class="quiz-step" id="quizStepLabel">Pertanyaan 1 dari 2</span></div>
+          <div class="quiz-progress" role="progressbar" aria-label="Progres kuis" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="quizProgressBar"></span></div>
+          <form id="habitQuizForm">
+            <fieldset><legend>Apa yang paling ingin kamu kembangkan?</legend>
+              <label class="choice-card"><input type="radio" name="goal" value="focus" required><span class="choice-icon">◎</span><span><strong>Fokus & konsentrasi</strong><small>Mengurangi distraksi dan menata prioritas.</small></span></label>
+              <label class="choice-card"><input type="radio" name="goal" value="consistency"><span class="choice-icon">↗</span><span><strong>Konsistensi</strong><small>Membangun kebiasaan kecil yang berulang.</small></span></label>
+              <label class="choice-card"><input type="radio" name="goal" value="planning"><span class="choice-icon">▦</span><span><strong>Perencanaan</strong><small>Menyusun hari dan minggu lebih terarah.</small></span></label>
+              <label class="choice-card"><input type="radio" name="goal" value="mindful"><span class="choice-icon">✳</span><span><strong>Refleksi diri</strong><small>Memberi ruang untuk berhenti dan memahami diri.</small></span></label>
+            </fieldset>
+            <fieldset><legend>Apa yang paling sering menjadi tantanganmu?</legend>
+              <label class="choice-card"><input type="radio" name="barrier" value="starting" required><span><strong>Sulit memulai</strong><small>Langkah pertama terasa terlalu besar.</small></span></label>
+              <label class="choice-card"><input type="radio" name="barrier" value="forgetting"><span><strong>Sering lupa</strong><small>Butuh pengingat yang mudah terlihat.</small></span></label>
+              <label class="choice-card"><input type="radio" name="barrier" value="overwhelmed"><span><strong>Terlalu banyak yang dipikirkan</strong><small>Butuh cara menyederhanakan aktivitas.</small></span></label>
+            </fieldset>
+            <button class="btn btn-full" type="submit">Lihat rekomendasiku <span aria-hidden="true">↗</span></button>
+          </form>
+          <div class="quiz-result hidden" id="quizResult" aria-live="polite"><span class="eyebrow">REKOMENDASI UNTUKMU</span><h3 id="quizResultTitle">Mulai dari satu langkah kecil.</h3><p id="quizResultText"></p><div id="quizResultProducts" class="quiz-result-products"></div><button class="text-link" type="button" id="quizTryAgain">Ulangi kuis ↺</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tracker-section" id="habit-tracker-section">
+      <div class="container tracker-layout">
+        <div class="tracker-copy" data-reveal><span class="eyebrow">RUANG KECIL UNTUK PROGRES</span><h2>Rayakan hal kecil yang berhasil kamu lakukan.</h2><p>Gunakan tracker sederhana ini untuk mencatat kebiasaan selama satu minggu. Tandai hari yang sudah dijalani, lalu lihat progresmu tumbuh.</p><div class="tracker-stats"><div><strong id="trackerPercent">0%</strong><span>Progres minggu ini</span></div><div><strong id="trackerDone">0</strong><span>Check-in selesai</span></div><div><strong id="trackerToday">0</strong><span>Hari ini</span></div></div><p class="storage-note" id="trackerStorageNote">Progres disimpan di browser pada perangkat ini.</p></div>
+        <div class="tracker-board" data-reveal>
+          <div class="tracker-board-head"><div><span class="eyebrow">TRACKER MINGGUAN</span><h3>Ritme kecil, progres nyata.</h3></div><span class="week-pill" id="trackerWeekLabel">Minggu ini</span></div>
+          <form id="addHabitForm" class="add-habit-form"><label class="sr-only" for="newHabitName">Nama kebiasaan baru</label><input id="newHabitName" minlength="2" maxlength="42" required placeholder="Contoh: Baca 10 menit"><button class="btn btn-small" type="submit">Tambah +</button></form><div class="tracker-form-meta"><small id="trackerLimitNote">0/12 kebiasaan digunakan. Maksimal 12 kebiasaan.</small><button class="text-link" type="button" id="restoreStarterHabits">Muat contoh kebiasaan awal ↺</button></div>
+          <div class="tracker-table-wrap"><div class="tracker-day-head"><span>Kebiasaan</span><div id="trackerDayLabels"></div><span>Aksi</span></div><div id="trackerRows" class="tracker-rows"></div></div>
+          <div class="tracker-board-foot"><span>✓ Tandai hari yang sudah kamu jalani.</span><button class="text-link" type="button" id="resetTrackerWeek">Reset minggu ini ↺</button></div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section challenge-section" id="seven-day-challenge">
+      <div class="container">
+        <div class="section-heading section-heading-row challenge-heading" data-reveal>
+          <div><span class="eyebrow">7-DAY BETTER CHALLENGE</span><h2>Tujuh hari untuk mulai dengan lebih sadar.</h2><p>Tantangan ringan untuk mencoba satu langkah kecil setiap hari. Kamu bisa berjalan dengan ritmemu sendiri—tidak perlu mengejar kesempurnaan.</p></div>
+          <span class="challenge-stamp">ONE STEP<br><strong>AT A TIME</strong></span>
+        </div>
+        <div class="challenge-shell" data-reveal>
+          <div class="challenge-overview">
+            <div><span class="pill">TANTANGAN GRATIS</span><h3 id="challengeTitle">Mulai perjalanan tujuh harimu.</h3><p id="challengeDescription">Pilih tombol mulai. Misi hari pertama akan terbuka, lalu hari berikutnya mengikuti tanggal mulai tantangan.</p></div>
+            <div class="challenge-progress-card"><strong id="challengeProgressText">0/7</strong><span>hari selesai</span><div class="challenge-progress"><span id="challengeProgressBar"></span></div><small id="challengeStatus">Belum dimulai</small></div>
+          </div>
+          <div class="challenge-days" id="challengeDays" aria-live="polite"></div>
+          <div class="challenge-actions"><button class="btn" type="button" id="startChallenge">Mulai tantangan ↗</button><button class="btn btn-outline" type="button" id="resetChallenge" hidden>Mulai ulang</button><button class="text-link" type="button" data-open-guide>Butuh ide? Tanya BetterGuide</button></div>
+          <p class="challenge-note" id="challengeStorageNote">Progres tantangan disimpan di browser pada perangkat ini.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section inspiration-section" id="daily-inspiration">
+      <div class="container inspiration-layout" data-reveal>
+        <div class="inspiration-label"><span class="eyebrow">A NOTE FOR TODAY</span><span class="inspiration-mark" aria-hidden="true">“</span></div>
+        <div class="inspiration-content"><p class="inspiration-quote" id="dailyQuote">Perubahan kecil tetap berarti, bahkan ketika tidak ada yang melihatnya.</p><div class="inspiration-footer"><span id="dailyQuoteByline">Catatan BetterHabits</span><div><button class="text-link" id="nextDailyQuote" type="button">Inspirasi lain ↻</button><button class="text-link" id="saveDailyQuote" type="button">♡ Simpan</button></div></div></div>
+      </div>
+    </section>
+
+    <section class="section-sm newsletter-section"><div class="container newsletter" data-reveal><div><span class="eyebrow">CATATAN UNTUK LANGKAH BERIKUTNYA</span><h2>Inspirasi kecil untuk hari yang lebih baik.</h2><p>Daftar untuk menerima ide rutinitas, prompt refleksi, dan kabar terbaru dari BetterHabits.</p></div><form id="newsletterForm" class="newsletter-form"><label class="sr-only" for="newsletterEmail">Alamat email</label><input id="newsletterEmail" type="email" placeholder="Alamat email kamu" required><button type="submit" class="btn">Daftar sekarang ↗</button><span class="form-note" id="newsletterMessage" aria-live="polite"></span></form></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container"><div class="footer-grid"><div><a class="brand footer-brand" href="index.html"><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M25 45C9 37 4 22 13 10C24 10 31 20 27 32C33 15 42 8 49 11C51 26 42 40 25 45Z" fill="#AFC49B"/><path d="M26 45V26" stroke="white" stroke-width="2.2" stroke-linecap="round"/></svg><span>BetterHabits</span></a><p class="footer-description">Panduan, jurnal, dan tools sederhana untuk membangun rutinitas yang lebih baik. Mulai kecil, jalani dengan konsisten, dan bertumbuh sesuai ritmemu.</p></div><div><h4>Jelajahi</h4><ul><li><a href="index.html">Beranda</a></li><li><a href="produk.html">Produk</a></li><li><a href="tentang.html">Tentang kami</a></li><li><a href="keranjang.html">Keranjang</a></li></ul></div><div><h4>Koleksi</h4><ul><li><a href="produk.html?kategori=E-Book">E-Book</a></li><li><a href="produk.html?kategori=Buku">Jurnal & buku</a></li><li><a href="produk.html?kategori=Planner">Planner & tracker</a></li><li><a href="produk.html?kategori=Aksesoris">Aksesori</a></li></ul></div><div><h4>Temukan ritmemu</h4><p class="footer-description">Satu pengingat kecil untuk memberi ruang pada proses, bukan menuntut kesempurnaan.</p><a class="footer-cta" href="tentang.html">Kenali cerita kami ↗</a></div></div><div class="footer-bottom"><span>© <span data-year></span> BetterHabits. Hak cipta dilindungi.</span><span>Dibuat dengan perhatian · Small Changes, Big Impact.</span></div></div></footer>
+
+  <div class="floating-actions"><button class="float-btn back-top" type="button" aria-label="Kembali ke atas" title="Kembali ke atas">↑</button></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="quickModal" aria-hidden="true">
+  <section class="modal quick-modal" role="dialog" aria-modal="true" aria-labelledby="quickTitle" tabindex="-1">
+    <button class="modal-close" data-close-modal type="button" aria-label="Tutup detail produk" data-modal-initial-focus>×</button>
+    <div class="quick-grid">
+      <div class="quick-art" id="quickArt"></div>
+      <div class="quick-info">
+        <span class="pill" id="quickCategory">KOLEKSI</span>
+        <div class="quick-badge-line" id="quickBadge"></div>
+        <h2 id="quickTitle">Nama produk</h2>
+        <p class="quick-rating" id="quickRating"></p>
+        <div class="quick-price-row"><strong class="quick-price" id="quickPrice"></strong><del id="quickOldPrice" hidden></del></div>
+        <p class="quick-description" id="quickDescription"></p>
+        <div class="quick-spec-grid">
+          <div><span>Format</span><strong id="quickType">Produk</strong></div>
+          <div><span>Akses</span><strong id="quickDelivery">Informasi</strong></div>
+        </div>
+        <div class="quick-detail-block"><h3>Yang kamu dapatkan</h3><ul class="quick-bullets" id="quickBullets"></ul></div>
+        <div class="quick-detail-block quick-extra"><h3>Di dalam produk</h3><p id="quickDetails"></p></div>
+        <div class="quick-purchase-row">
+          <div class="quick-quantity"><span>Jumlah</span><div><button type="button" data-quick-qty="-1" aria-label="Kurangi jumlah">−</button><output id="quickQtyValue">1</output><button type="button" data-quick-qty="1" aria-label="Tambah jumlah">+</button></div></div>
+          <span class="quick-stock-note">Pilihan yang pas untuk langkahmu.</span>
+        </div>
+        <div class="quick-actions"><button class="btn" id="quickAdd" data-add="" data-quantity="1" type="button">Tambah ke keranjang</button><button class="btn btn-outline" id="quickBuyNow" type="button">Beli sekarang ↗</button></div>
+        <small class="quick-disclaimer">Informasi dan ulasan merupakan konten demonstrasi. Produk digital/fisik mengikuti keterangan di atas.</small>
+      </div>
+    </div>
+  </section>
+</div>
+    <div class="modal-backdrop" id="successModal" aria-hidden="true"><section class="modal success-modal" role="dialog" aria-modal="true" aria-labelledby="successTitle" tabindex="-1"><button class="modal-close" data-close-modal type="button" aria-label="Tutup konfirmasi" data-modal-initial-focus>×</button><div class="modal-icon">🌱</div><span class="eyebrow">PESANAN DEMO</span><h2 id="successTitle">Pesanan diterima!</h2><p id="successMessage">Terima kasih telah memilih BetterHabits.</p><button class="btn btn-full" type="button" data-close-modal>Kembali menjelajah</button></section></div>
+
+  <datalist id="productSuggestions"></datalist>
+  <div class="modal-backdrop mini-cart-backdrop" id="miniCartDrawer" aria-hidden="true">
+    <aside class="mini-cart-drawer" role="dialog" aria-modal="true" aria-labelledby="miniCartTitle" tabindex="-1">
+      <div class="mini-cart-head"><div><span class="eyebrow">DITAMBAHKAN KE KERANJANG</span><h2 id="miniCartTitle">Pilihanmu tersimpan.</h2></div><button class="modal-close" data-close-modal type="button" aria-label="Tutup keranjang mini" data-modal-initial-focus>×</button></div>
+      <div class="mini-cart-product" id="miniCartProduct"></div>
+      <div class="mini-cart-subtotal"><span>Subtotal saat ini</span><strong id="miniCartSubtotal">Rp0</strong></div>
+      <p class="mini-cart-note">Kamu bisa mengatur jumlah, promo, dan detail pemesanan di halaman keranjang.</p>
+      <div class="mini-cart-actions"><a class="btn btn-full" href="keranjang.html">Lihat keranjang ↗</a><button class="btn btn-outline btn-full" data-close-modal type="button">Lanjut menjelajah</button></div>
+    </aside>
+  </div>
+
+</body>
+</html>
